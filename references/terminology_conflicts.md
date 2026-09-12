@@ -24,3 +24,10 @@
 | warning / caution / note | 警告／注意／注 | 等级和作用范围不同 | 保留原等级和视觉层级 |
 | may / should / must | 可能／应／必须 | 证据和义务强度不同 | 不升级、不降级 |
 | do not / must not | 不要／不得 | 一般禁止动作与强制禁止的强度可能不同 | 先看全文规范体系 |
+| verify（FCOM 程序） | 核实／证实 | FCOM 中文版正常／补充程序中两者混用 | 统一“核实”；“证实”只作运营人风格备选 |
+| traffic advisory (TA) | 交通咨询／活动咨询 | FCTM 与 FCOM 缩写表作“交通咨询”，FCOM 中文版警告章节作“活动咨询” | 默认“交通咨询”，同一译本内统一 |
+| go-around and missed approach（并列） | 复飞和中断进近 | 两词并列时需要两个不同中文；单独出现的 missed approach 仍按 FCTM 用法作“复飞” | 保留并列结构，不合并成一个“复飞” |
+| engine inoperative | 发动机不工作／单发 | 性能章节标题与 All Engines（双发）成对时作“单发” | 叙述中作“发动机不工作” |
+| caution（系统语境） | 警戒／注意 | MASTER CAUTION、caution light 是系统警戒；CAUTION: 是警告层级标签 | 系统灯和系统信息作“警戒”，层级标签作“注意” |
+| as applicable / if available | 如适用／如可用 | 适用性与可用性不同 | 不互换 |
+| fire suppression / fire extinguishing | 火情抑制／灭火 | 抑制系统不等于扑灭火源 | 按原文区分，不统一成“灭火” |

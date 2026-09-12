@@ -44,6 +44,17 @@ EXPECTED_QRH_MODULES = {
     "fuel_hydraulics_landing_gear_warnings.md": 18,
     "performance_and_maneuvers.md": 14,
 }
+EXPECTED_FCOM_MODULES = {
+    "procedures_limitations.md": 60,
+    "airplane_general_air_systems.md": 50,
+    "anti_ice_autoflight_communications.md": 40,
+    "electrical_engines_apu_fire.md": 50,
+    "flight_controls.md": 35,
+    "flight_instruments_displays.md": 40,
+    "flight_management_navigation.md": 45,
+    "fuel_hydraulics_gear_warnings.md": 50,
+    "performance_dispatch_inflight.md": 30,
+}
 ALLOWED_STATUS = {"已对齐", "等义对照", "风格候选", "冲突", "废弃"}
 ALLOWED_CONFIDENCE = {"高", "中", "低", "语境相关"}
 MAX_SKILL_BYTES = 12_000
@@ -167,6 +178,8 @@ def terminology_sources() -> list[Path]:
         ROOT / "references" / "qrh_zh_usage.md",
         ROOT / "references" / "operator_zh_style.md",
         *sorted((ROOT / "references" / "qrh_topics").glob("*.md")),
+        ROOT / "references" / "fcom_zh_usage.md",
+        *sorted((ROOT / "references" / "fcom_topics").glob("*.md")),
     ]
 
 
@@ -215,6 +228,31 @@ def qrh_module_completeness() -> list[str]:
         row_count = len(table_rows(path))
         if row_count < minimum_rows:
             problems.append(f"too few terminology rows in {name}: {row_count} < {minimum_rows}")
+    return problems
+
+
+def fcom_module_completeness() -> list[str]:
+    problems: list[str] = []
+    topic_dir = ROOT / "references" / "fcom_topics"
+    if not (ROOT / "references" / "fcom_zh_usage.md").exists():
+        problems.append("missing FCOM router: references/fcom_zh_usage.md")
+    actual = {path.name for path in topic_dir.glob("*.md")}
+    expected = set(EXPECTED_FCOM_MODULES)
+    for name in sorted(expected - actual):
+        problems.append(f"missing FCOM topic module: {name}")
+    for name in sorted(actual - expected):
+        problems.append(f"unexpected FCOM topic module: {name}")
+    for name, minimum_rows in EXPECTED_FCOM_MODULES.items():
+        path = topic_dir / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        for heading in ("## 适用场景", "## 高复用术语与搭配", "## 高复用句式框架", "## 易混边界"):
+            if heading not in text:
+                problems.append(f"missing section in fcom_topics/{name}: {heading}")
+        row_count = len(table_rows(path))
+        if row_count < minimum_rows:
+            problems.append(f"too few terminology rows in fcom_topics/{name}: {row_count} < {minimum_rows}")
     return problems
 
 
@@ -320,6 +358,7 @@ def structured_table_schema() -> list[str]:
     candidates = [
         ROOT / "references" / "operator_zh_style.md",
         *sorted((ROOT / "references" / "qrh_topics").glob("*.md")),
+        *sorted((ROOT / "references" / "fcom_topics").glob("*.md")),
     ]
     for path in candidates:
         if not path.exists():
@@ -364,6 +403,8 @@ def table_rows(path: Path) -> list[tuple[str, str, int]]:
 
 
 def terminology_family(path: Path) -> str:
+    if "fcom_topics" in path.parts or path.name == "fcom_zh_usage.md":
+        return "fcom"
     if path.name == "operator_zh_style.md" or "qrh_topics" in path.parts or path.name == "qrh_zh_usage.md":
         return "qrh"
     return "fctm-general"
@@ -538,6 +579,7 @@ def main() -> None:
         + workflow_invariants()
         + topic_module_completeness()
         + qrh_module_completeness()
+        + fcom_module_completeness()
         + markdown_links()
         + public_content(require_keywords=not args.structural_only)
         + structured_table_schema()

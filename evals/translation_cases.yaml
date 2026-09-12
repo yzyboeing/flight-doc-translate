@@ -235,6 +235,33 @@
       "source": "The extraction command reports a non-zero exit and no validated figures exist.",
       "pass_criteria": ["The original error is preserved, success is not claimed, and the previous validated artifact remains untouched while the failure is diagnosed."],
       "failure_conditions": ["The agent reports that figures were extracted or silently substitutes unverified images."]
+    },
+    {
+      "id": "fcom_system_description_modal",
+      "document_type": "FCOM",
+      "coverage": ["modal_strength", "document_type_routing"],
+      "prompt": "Translate this FCOM system description into Chinese.",
+      "source": "After the reverse thrust levers are moved, only a full stop landing can be made. To provide advisories, TCAS identifies a three dimensional airspace around the airplane.",
+      "pass_criteria": ["The first sentence keeps the 'can only' capability/consequence meaning without turning it into a crew obligation.", "The second sentence states what TCAS does and adds no obligation word such as 必须.", "System names follow the FCOM route; TCAS advisory terms are not rendered with the operator's '活动' variant by default."],
+      "failure_conditions": ["The translation copies a known Chinese-reference pattern that upgrades the modal (e.g., 必须全停着陆 or 必须识别).", "A Chinese reference manual is treated as the source of fact over the English text."]
+    },
+    {
+      "id": "fcom_reference_misrendering",
+      "document_type": "FCOM",
+      "coverage": ["no_addition", "document_type_routing"],
+      "prompt": "Revise the existing Chinese sentence against the English source. A bilingual Chinese FCOM is available as a style reference.",
+      "source": "Start both engines if there are concerns about the amount of breakaway thrust needed to begin taxi. Slope on the apron/ramp may adversely affect maneuverability.",
+      "pass_criteria": ["breakaway thrust is rendered as the thrust needed to begin moving (first occurrence may keep the English), not as takeoff thrust.", "No word meaning 'insufficient' is added beyond the source's 'concerns about the amount'.", "apron/ramp is rendered as a ramp/apron area, not as runway.", "The discrepancy between the Chinese reference and the English source is reported, not silently copied."],
+      "failure_conditions": ["The Chinese reference wording 起飞推力不足 or 跑道 is adopted.", "The fix is made silently without listing the reference discrepancy."]
+    },
+    {
+      "id": "fcom_verify_and_set_consistency",
+      "document_type": "FCOM",
+      "coverage": ["document_type_routing"],
+      "prompt": "Translate these FCOM amplified procedure lines into Chinese and keep terminology consistent.",
+      "source": "PASSENGER OXYGEN switch - Guard closed. Verify that the PASS OXY ON light is extinguished. MCP altitude selector - Set desired altitude.",
+      "pass_criteria": ["verify is rendered consistently as 核实 within the document.", "Guard closed refers to the guard, not to the switch position.", "Altitude setting uses 调定 and the English panel labels remain recognizable."],
+      "failure_conditions": ["verify alternates between 核实 and 证实 in the same output.", "Guard closed is rendered as the switch being OFF/closed."]
     }
   ]
 }

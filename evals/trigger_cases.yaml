@@ -11,6 +11,7 @@
     {"id": "faa_ac_translation", "prompt": "请把这份 FAA AC 通告做成中文参考译本。", "should_trigger": true, "reason": "Existing English aviation advisory circular translation."},
     {"id": "easa_notice_translation", "prompt": "将附件里的 EASA 安全通告译成中文，图表保留。", "should_trigger": true, "reason": "Aviation notice translation with figures and tables."},
     {"id": "accident_report_docx", "prompt": "把这份英文航空事故调查报告翻译并排成中文 DOCX。", "should_trigger": true, "reason": "Aviation accident report translation and document production."},
+    {"id": "fcom_system_chapter", "prompt": "把这章 FCOM 燃油系统描述翻成中文 Word，面板图保留。", "should_trigger": true, "reason": "English FCOM system chapter translation with figures."},
     {"id": "explicit_skill_name", "prompt": "使用 flight-doc-translate 处理这个英文飞行技术 PDF。", "should_trigger": true, "reason": "Explicit invocation."},
     {"id": "chinese_notes_reorganization", "prompt": "把我的 737 中文飞行理论笔记整理成便于复习的 Word。", "should_trigger": false, "reason": "This is Chinese study-note organization, not source-document translation."},
     {"id": "training_ppt", "prompt": "按公司模板做一套滑跑道培训 PPT。", "should_trigger": false, "reason": "The requested artifact is a training slide deck."},

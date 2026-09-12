@@ -12,6 +12,7 @@
 - 先识别 FCTM、QRH、FCOM、SOP、法规或事故调查等文档类型，再使用对应中文表达；不同文体不能相互强化或稀释。
 - 将 FCTM 第 1—8 章重构为八个场景模块，覆盖综合信息、地面操作、起飞和起始爬升、爬升／巡航／下降／等待、进近和复飞、着陆、机动飞行及非正常操作。
 - 将 QRH 表达按检查单结构及系统重构为六个模块，覆盖检查单字段、控制件状态、条件分支、机组协同和主要系统术语。
+- 将 FCOM 系统描述、控制和指示、程序、限制和性能章节表达重构为九个模块，并记录中文参考版内部的同词多译与已证实误用，避免把参考译法当作事实来源。
 - 翻译时根据材料内容和涉及范围按需加载相关模块，使用其中的高复用术语、动作搭配、句式框架和易混边界；不会把无关章节或运行数值带入译文。
 - 每份文档定稿并完成最终 QA 后，复盘术语、句式、歧义、版式和检查经验；只把经过验证、可复用且已脱敏的经验回写到 Skill，没有合格经验时不制造条目。
 - 保留原图、表格、警告层级、版权和出口管制标识，并对生成的 DOCX 做逐页渲染检查。
@@ -63,6 +64,22 @@ python3 <skill-creator>/scripts/quick_validate.py .
 4. [飞控、仪表和导航](references/qrh_topics/flight_controls_instruments_navigation.md)
 5. [燃油、液压、起落架和警告](references/qrh_topics/fuel_hydraulics_landing_gear_warnings.md)
 6. [性能和机动](references/qrh_topics/performance_and_maneuvers.md)
+
+## FCOM 系统表达模块
+
+总入口是 [FCOM 中文用法路由](references/fcom_zh_usage.md)。九个模块分别覆盖：
+
+1. [程序结构、补充程序与限制](references/fcom_topics/procedures_limitations.md)
+2. [飞机概况、紧急设备、舱门与气源](references/fcom_topics/airplane_general_air_systems.md)
+3. [防冰排雨、自动飞行与通讯](references/fcom_topics/anti_ice_autoflight_communications.md)
+4. [电气、发动机与 APU、火警](references/fcom_topics/electrical_engines_apu_fire.md)
+5. [飞行操纵](references/fcom_topics/flight_controls.md)
+6. [飞行仪表与显示](references/fcom_topics/flight_instruments_displays.md)
+7. [飞行管理与导航](references/fcom_topics/flight_management_navigation.md)
+8. [燃油、液压、起落架与警告](references/fcom_topics/fuel_hydraulics_gear_warnings.md)
+9. [性能签派与空中性能](references/fcom_topics/performance_dispatch_inflight.md)
+
+FCOM 模块决定系统名称和程序用语，不覆盖 FCTM 训练叙述，也不改变 QRH 检查单结构。条目不含程序步骤、限制值、性能数据或构型有效性。
 
 来源分层见 [来源权威与文体路由](references/source_authority.md)，双语手册维护见 [手册导入流程](references/reference_ingestion.md)，稳定分歧见 [术语冲突与决策边界](references/terminology_conflicts.md)，DOCX 生成与字体／图层检查见 [DOCX 制作与视觉 QA](references/docx_production.md)。
 
