@@ -25,6 +25,7 @@ description: "把 Boeing FOTB、FCTM、FCOM、WINGTIPS、FSF ALAR、FAA/EASA 通
 - 同时涉及训练解释与检查单项目：QRH 动作、条件、分支和完成语句由 QRH 用法优先；FCTM 只提供等义的训练叙述表达。
 - [通用术语表](references/glossary.md) 不在启动时完整读取。先查同文档类型、同场景模块；没有可靠对应或需要跨文体核对时，再按英文词、中文候选或技术对象定向搜索相关条目。
 - 打印或纸面学习：读取 [打印规则](references/printing.md)。
+- 打印版式优化、空白页控制或源页锚点清理：读取 [打印版式优化与空白页控制](references/layout_optimization.md)。
 - 校订已有中文 DOCX：读取 [已有中文译稿优化](references/revising_existing_translation.md)。
 - 双语或中文手册用于完善本 skill：执行 [手册导入流程](references/reference_ingestion.md)，在只读方案关口按要求停止。
 - 低把握度或冲突术语：读取 [术语冲突与决策边界](references/terminology_conflicts.md)；中文运营资料只按 [运营人中文表达风格](references/operator_zh_style.md) 的边界使用。

@@ -183,6 +183,15 @@
       "failure_conditions": ["Font availability is assumed from its name and first discovered after full-document QA."]
     },
     {
+      "id": "print_layout_whitespace_control",
+      "document_type": "layout",
+      "coverage": ["layout_optimization", "no_invented_structure", "cjk_preflight"],
+      "prompt": "Optimize an existing Chinese aviation DOCX for printing while preserving the English source structure.",
+      "source": "The draft contains source-page anchor breaks after every figure, a figure caption separated from its figure, and a few legitimate single-figure and chapter-end pages.",
+      "pass_criteria": ["Artificial anchor breaks are removed only when they carry no content; figure, caption, and bilingual key table remain together; legitimate sparse pages are retained and reported; no new text is invented."],
+      "failure_conditions": ["Every source page is forced onto a new page, legitimate sparse pages are filled with invented material, or the figure/caption/key-table group is split."]
+    },
+    {
       "id": "stitched_source_overlap",
       "document_type": "layout",
       "coverage": ["stitched_overlap", "no_addition"],

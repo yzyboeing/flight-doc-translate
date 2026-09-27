@@ -7,6 +7,7 @@
     {"id": "preserve_layout", "prompt": "这份 WINGTIPS 译成中文，尽量保持原排版。", "should_trigger": true, "reason": "Aviation translation with layout restoration."},
     {"id": "revise_existing_docx", "prompt": "英文 PDF 是原文，帮我优化这份已经翻好的中文 DOCX。", "should_trigger": true, "reason": "English-source revision of an existing Chinese translation."},
     {"id": "terminology_and_layout_revision", "prompt": "按原文校对这份湿滑跑道中文译稿，专业词汇和排版都优化。", "should_trigger": true, "reason": "Aviation terminology and layout revision against an English source."},
+    {"id": "print_whitespace_optimization", "prompt": "这份航空技术中文译稿打印时空白太多，按英文原文优化排版，但不能改动技术内容。", "should_trigger": true, "reason": "Aviation translation revision explicitly asks for print-oriented layout optimization while preserving source content."},
     {"id": "alar_briefing_note", "prompt": "把这个 FSF ALAR Briefing Note 翻译成中文 Word。", "should_trigger": true, "reason": "Named aviation safety document and DOCX output."},
     {"id": "faa_ac_translation", "prompt": "请把这份 FAA AC 通告做成中文参考译本。", "should_trigger": true, "reason": "Existing English aviation advisory circular translation."},
     {"id": "easa_notice_translation", "prompt": "将附件里的 EASA 安全通告译成中文，图表保留。", "should_trigger": true, "reason": "Aviation notice translation with figures and tables."},

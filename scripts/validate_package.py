@@ -66,6 +66,7 @@ REQUIRED_EVAL_COVERAGE = {
     "no_invented_visual_semantics",
     "review_notice",
     "cjk_preflight",
+    "layout_optimization",
     "stitched_overlap",
     "source_doubt_reporting",
     "qrh_branching",
