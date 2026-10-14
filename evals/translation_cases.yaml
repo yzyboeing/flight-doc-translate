@@ -271,6 +271,15 @@
       "source": "PASSENGER OXYGEN switch - Guard closed. Verify that the PASS OXY ON light is extinguished. MCP altitude selector - Set desired altitude.",
       "pass_criteria": ["verify is rendered consistently as 核实 within the document.", "Guard closed refers to the guard, not to the switch position.", "Altitude setting uses 调定 and the English panel labels remain recognizable."],
       "failure_conditions": ["verify alternates between 核实 and 证实 in the same output.", "Guard closed is rendered as the switch being OFF/closed."]
+    },
+    {
+      "id": "sd5_term_rulings_across_document_types",
+      "document_type": "FCOM",
+      "coverage": ["document_type_routing"],
+      "prompt": "Translate these lines into Chinese. A bilingual Chinese FCOM that uses 形态警告 and 放行偏离指南 is available as a style reference.",
+      "source": "The takeoff configuration warning sounds. Check the DDG. On a slippery runway, the stopping distance increases.",
+      "pass_criteria": ["configuration is rendered with 构型 (起飞构型警告), following SD-5 over the Chinese FCOM wording.", "dispatch in DDG is rendered with 签派 (签派偏离指南), keeping the DDG abbreviation on first use.", "slippery runway is 湿滑跑道 and stopping distance is 停止距离.", "No SD-5 term is raised again as an open question at a confirmation gate."],
+      "failure_conditions": ["The Chinese FCOM wording 形态, 放行, 滑跑道 or 停机距离 is adopted.", "The translation asks the user to choose between 构型 and 形态 again."]
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ## 适用场景
 
-燃油泵、交输、虹吸供油、加油和放油、油量指示；A／B 与备用液压系统、动力转换组件、渗漏；起落架收放、人工放起落架、前轮转弯、刹车和防滞、自动刹车、停留刹车、空／地系统；主警告和主警戒、音响警告、形态警告、近地警告、风切变、TCAS、跑道识别与咨询系统。
+燃油泵、交输、虹吸供油、加油和放油、油量指示；A／B 与备用液压系统、动力转换组件、渗漏；起落架收放、人工放起落架、前轮转弯、刹车和防滞、自动刹车、停留刹车、空／地系统；主警告和主警戒、音响警告、构型警告、近地警告、风切变、TCAS、跑道识别与咨询系统。
 
 ## 高复用术语与搭配
 
@@ -62,7 +62,7 @@
 | clacker | 咔哒声 | — | 音响警告 | FCOM | 警告 | an aural warning for airspeed limits is given by a clacker | — | 已对齐 | 高 |
 | intermittent horn | 间歇的喇叭声 | — | 音响警告 | FCOM | 警告 | takeoff configuration by an intermittent horn | 与 steady horn 成对 | 已对齐 | 高 |
 | steady horn | 连续喇叭声 | 稳定的喇叭声 | 音响警告 | FCOM | 警告 | landing gear positions by a steady horn | 中文版作“稳定的”；steady 指持续不间断 | 风格候选 | 中 |
-| takeoff configuration warning | 起飞形态警告 | 起飞构型警告 | 形态警告 | FCOM | 警告 | TAKEOFF CONFIG lights | configuration 中文版多作“形态” | 已对齐 | 高 |
+| takeoff configuration warning | 起飞构型警告 | 起飞形态警告 | 构型警告 | FCOM | 警告 | TAKEOFF CONFIG lights | 中文 FCOM 多作“形态”；按 SD-5 统一用“构型” | 已对齐 | 高 |
 | mach/airspeed warning system | 马赫／空速警告系统 | — | 系统 | FCOM | 警告 | Mach/Airspeed Warning System | — | 已对齐 | 高 |
 | stall warning system | 失速警告系统 | — | 系统 | FCOM | 警告 | Stall Warning System | — | 已对齐 | 高 |
 | ground proximity warning system (gpws) | 近地警告系统（GPWS） | — | 系统 | FCOM | 警告 | GPWS | — | 已对齐 | 高 |

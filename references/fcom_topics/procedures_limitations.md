@@ -49,7 +49,7 @@
 | static discharge wicks | 放电刷 | 静电放电刷 | 机体部件 | FCOM | 正常程序 | Static discharge wicks — Check | — | 已对齐 | 高 |
 | position light | 航行灯 | 位置灯 | 外部灯光 | FCOM | 正常程序 | position and strobe lights | 驾驶舱标签 POSITION 可保留英文 | 已对齐 | 高 |
 | strobe light | 频闪灯 | 闪光灯 | 外部灯光 | FCOM | 正常程序 | Strobe light | 与防撞灯分开 | 已对齐 | 高 |
-| dispatch deviations guide (ddg) | 放行偏离指南（DDG） | 放行偏差指南 | 文件名称 | FCOM | 正常程序 | check the DDG or the operator equivalent | 中文版缩写表与正文两种写法；首次保留缩写，同一译本内统一 | 冲突 | 中 |
+| dispatch deviations guide (ddg) | 签派偏离指南（DDG） | 放行偏离指南 | 文件名称 | FCOM | 正常程序 | check the DDG or the operator equivalent | 中文 FCOM 作“放行偏离指南／放行偏差指南”；按 SD-5 dispatch 统一用“签派”，首次保留缩写 | 已对齐 | 中 |
 | operator equivalent | 运营人的等效文件 | 运营人等效资料 | 文件指代 | FCOM | 正常程序 | the DDG or the operator equivalent | 保留“或”并列；不指定具体文件 | 已对齐 | 高 |
 | recall | 再现 | 调出 | 信号牌功能 | FCOM | 正常程序 | during recall | 指系统信号牌再现功能，不译“召回” | 已对齐 | 高 |
 | master caution reset | 主警戒复位 | 主警戒重置 | 控制件动作 | FCOM | 正常程序 | after a master caution reset | 与 recall 分开 | 已对齐 | 高 |
@@ -100,7 +100,7 @@
 | English pattern | 中文框架 | 控制点 |
 |---|---|---|
 | Verify that X is Y. | 核实 X 在 Y 位／处于 Y 状态。 | 只核实，不改写成执行移位 |
-| If there is an incorrect configuration or response: • do X | 如果存在不正确的配置或响应：• 执行 X | 条件支配整个列表 |
+| If there is an incorrect configuration or response: • do X | 如果存在不正确的构型或响应：• 执行 X | 条件支配整个列表；configuration 按 SD-5 用“构型” |
 | Maintenance must first determine that it is safe to X. | 维护人员必须首先确认 X 是安全的。 | 保留主体和“首先” |
 | Do not accomplish X for the following conditions: | 在以下情况下，不要执行 X： | 否定不升级为“严禁” |
 | Do the normal X Procedure except Y. | 执行正常的 X 程序，但 Y。 | 例外只限原文所列 |

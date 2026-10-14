@@ -25,7 +25,7 @@
 | power control unit (pcu) | 动力控制组件（PCU） | 液压控制组件 | 作动部件 | FCOM | 飞行操纵 | hydraulic power control units | 中文版缩写表作“动力控制组件”，系统描述作“液压控制组件” | 冲突 | 中 |
 | control wheel | 驾驶盘 | — | 控制件 | FCOM | 飞行操纵 | control wheel, column and pedals | 与驾驶杆分开 | 已对齐 | 高 |
 | control column | 驾驶杆 | — | 控制件 | FCOM | 飞行操纵 | each control column vibrates | — | 已对齐 | 高 |
-| rudder pedals | 方向舵脚蹬 | — | 控制件 | FCOM | 飞行操纵 | two pairs of rudder pedals | 与刹车踏板区分 | 已对齐 | 高 |
+| rudder pedals | 方向舵脚蹬 | — | 控制件 | FCOM | 飞行操纵 | two pairs of rudder pedals | 与刹车脚蹬区分（SD-5） | 已对齐 | 高 |
 | transfer mechanism | 转换机构 | — | 机械部件 | FCOM | 飞行操纵 | allows the pilots to bypass a jammed control | — | 已对齐 | 高 |
 | jammed control | 卡阻的操纵 | 操纵卡阻 | 故障状态 | FCOM | 飞行操纵 | bypass a jammed control or surface | — | 已对齐 | 高 |
 | aileron trim switches | 副翼配平电门 | — | 控制件 | FCOM | 飞行操纵 | aileron trim switches | — | 已对齐 | 高 |

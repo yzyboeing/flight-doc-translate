@@ -2,7 +2,7 @@
 
 ## 适用场景
 
-飞行中性能、非正常形态性能、紧急下降、空速不可靠、颠簸穿越、交通／地形避让和其他非正常机动。具体数值和动作顺序必须回到当前来源，不进入本模块。
+飞行中性能、非正常构型性能、紧急下降、空速不可靠、颠簸穿越、交通／地形避让和其他非正常机动。具体数值和动作顺序必须回到当前来源，不进入本模块。
 
 ## 高复用术语与搭配
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Performance Inflight | 空中性能 | 飞行中性能 | 性能章节 | QRH | 性能 | performance section | 栏目名称按当前资料统一 | 等义对照 | 中 |
 | performance data | 性能数据 | 性能资料 | 数据 | QRH／FCOM | 性能 | approved performance data | 不从参考库带入数值 | 已对齐 | 高 |
-| non-normal configuration landing distance | 非正常形态着陆距离 | 非正常构型着陆距离 | 性能数据 | QRH | 着陆性能 | landing distance table | 形态与构型按文体统一 | 已对齐 | 高 |
-| landing distance table | 着陆距离表 | 着陆距离数据表 | 性能表 | QRH | 着陆性能 | check the table | 不改写为停机距离表 | 已对齐 | 高 |
+| non-normal configuration landing distance | 非正常构型着陆距离 | 非正常形态着陆距离 | 性能数据 | QRH | 着陆性能 | landing distance table | 统一用“构型”（2026-09-11 用户裁定，SD-5） | 已对齐 | 高 |
+| landing distance table | 着陆距离表 | 着陆距离数据表 | 性能表 | QRH | 着陆性能 | check the table | 不改写为停止距离表 | 已对齐 | 高 |
 | unreliable airspeed | 空速不可靠 | 不可靠空速 | 数据状态 | QRH | 飞行中性能 | flight with unreliable airspeed | 标题词序服从中文结构 | 已对齐 | 高 |
 | turbulent air penetration | 穿越颠簸气流 | 颠簸气流穿越 | 飞行场景 | QRH／FCTM | 巡航 | penetration speed | 不简化为普通颠簸 | 已对齐 | 高 |
 | emergency descent | 紧急下降 | 应急下降 | 非正常机动 | QRH | 机动 | emergency descent checklist | 与普通快速下降区分 | 已对齐 | 高 |

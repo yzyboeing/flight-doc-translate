@@ -19,7 +19,7 @@
 | 电气、发动机、APU、火警、烟雾、过热 | [电气、发动机、APU 和防火](qrh_topics/electrical_engines_apu_fire.md) |
 | 自动飞行、飞行操纵、空速、显示、导航、飞行管理 | [飞控、仪表和导航](qrh_topics/flight_controls_instruments_navigation.md) |
 | 燃油、液压、起落架、构型警告和警告系统 | [燃油、液压、起落架和警告](qrh_topics/fuel_hydraulics_landing_gear_warnings.md) |
-| 非正常机动、紧急下降、避让、飞行中性能、非正常形态性能 | [性能和机动](qrh_topics/performance_and_maneuvers.md) |
+| 非正常机动、紧急下降、避让、飞行中性能、非正常构型性能 | [性能和机动](qrh_topics/performance_and_maneuvers.md) |
 
 跨系统检查单可加载多个模块，但仍以当前检查单的章节、技术对象和适用性为准。不要因孤立词命中而加载全部 QRH 模块。
 

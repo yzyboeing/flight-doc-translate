@@ -55,7 +55,7 @@
 | slow to an appropriate speed before the turn | 转弯前减速到适当速度 | 不自行加入数值 |
 | maintain clearance from X | 与 X 保持间隔 | 明确间隔对象 |
 | use visual cues to determine X | 使用目视提示判断 X | 不把提示写成保证 |
-| the main gear follows a path inside X | 主起落架沿 X 内侧的轨迹通过 | 保留转弯几何关系 |
+| the main gear follows a path inside X | 主轮沿 X 内侧的轨迹通过 | 保留转弯几何关系；main gear 译“主轮”（2026-09-11 用户裁定，SD-5） |
 | braking effectiveness may be reduced | 刹车效应可能降低 | 保留可能性 |
 | if directional control becomes a problem | 如果方向控制出现问题 | 后续动作必须服从原文 |
 | taxi with caution in X conditions | 在 X 条件下谨慎滑行 | 不补写本模块没有的程序 |

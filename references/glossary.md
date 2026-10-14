@@ -10,6 +10,27 @@
 - 驾驶舱固定标签、缩写和模式名称原则上保留英文；只有原文或适用的受控标准明确给出中文时才替换。
 - 新增术语必须记录英文、采用译法、技术对象、文档类型、语境、状态和把握度；用户未明确要求更新本 skill 时，只更新任务内术语表，不改本文件。
 
+## 用户术语裁定（2026-09-11 确认，跨文档持续有效）
+
+用户在《Landing on Slippery Runways》FOTB 译本终稿后逐项裁定以下差异词，今后一律照此翻译（对应 `standing_decisions.md` SD-5，适用于 FCTM、QRH、FCOM 等全部文体）；与下表冲突的旧条目以本表为准（已同步更新下方各条目）：
+
+| English | 裁定译法 | 取代 |
+|---|---|---|
+| dispatch | 签派 | 放行 |
+| Flight Operations Technical Bulletin（FOTB） | 飞行运行技术通告 | 飞行操作技术公告 |
+| Boeing Commercial Airplane Group | 波音民用飞机集团 | 波音商用飞机集团 |
+| configuration | 构型 | 形态（着陆构型、正常/非正常构型、刹车构型、反推构型等均用“构型”） |
+| margin | 裕度 | 余量 |
+| stopping distance | 停止距离 | 停机距离（含停止能力、停止装置、停止性能、停止存疑等衍生） |
+| slippery runway / slippery runway landing | 湿滑跑道／湿滑跑道着陆 | 滑跑道／滑跑道着陆 |
+| skid（防滞语境） | 打滑 | 滞胎 |
+| interlock position | 联锁位 | （用户口述“连锁位”，按同音标准词“联锁位”执行；如确需“互锁位/连锁位”再改） |
+| pedal（机轮刹车语境） | 脚蹬 | 踏板 |
+| forward thrust lever | 前推（推力）手柄 | 正推手柄 |
+| PIREP | 飞行员报告（PIREP） | 飞行员信息报告 |
+| main gear / nose gear（部件与事件） | 主轮／前轮 | 主起落架／前起落架（事件与部件均用主轮/前轮；带 landing 的部件全称 main/nose landing gear 仍译“主起落架／前起落架”，2026-10-14 用户确认） |
+| concept（稳定进近 concept） | 理念 | 概念（稳定进近理念） |
+
 ## 通用与运行
 
 | English | 中文 | 把握度／语境说明 |
@@ -26,10 +47,16 @@
 | runway centerline | 跑道中心线 | 高；FCTM 双语用法基准 |
 | landing roll | 着陆滑跑 | 高 |
 | touchdown | 接地 | 高 |
-| stopping distance | 停机距离 | 高；运行叙述用语，与着陆距离区分 |
-| main gear touchdown | 主轮接地 | 高；描述事件，部件名称仍为“主起落架” |
-| nose wheel touchdown | 前轮接地 | 高；描述事件，部件名称按原文区分 |
-| stabilized approach | 稳定进近 | 高；不用“稳定进近理念” |
+| stopping distance | 停止距离 | 高；运行叙述用语，与着陆距离区分（2026-09-11 用户裁定，原“停机距离”作废） |
+| main gear touchdown | 主轮接地 | 高；事件与部件名称均用“主轮”（2026-09-11 用户裁定） |
+| nose wheel touchdown | 前轮接地 | 高；事件与部件名称均用“前轮”（2026-09-11 用户裁定） |
+| stabilized approach | 稳定进近 | 高；原文无 concept 时不加“理念” |
+| stabilized approach concept | 稳定进近理念 | 高；concept 译“理念”（2026-09-11 用户裁定） |
+| dispatch | 签派 | 高；签派数据/签派要求/签派时（2026-09-11 用户裁定，原“放行”作废） |
+| Flight Operations Technical Bulletin (FOTB) | 飞行运行技术通告 | 高；公告标题固定译法（2026-09-11 用户裁定） |
+| Boeing Commercial Airplane Group | 波音民用飞机集团 | 高；机构名固定译法（2026-09-11 用户裁定） |
+| margin | 裕度 | 高；着陆裕度、距离裕度、机动裕度（2026-09-11 用户裁定，原“余量”作废） |
+| configuration | 构型 | 高；着陆构型、正常/非正常构型、刹车构型、反推构型（2026-09-11 用户裁定，原“形态”作废） |
 | glide path | 下滑航径 | 高；与 `glideslope` 的“下滑道”区分 |
 | automatic terminal information service (ATIS) | 航站自动情报服务（ATIS） | 高 |
 
@@ -72,9 +99,9 @@
 | into-wind aileron | 迎风施加副翼／使用上风副翼 | 高；动作与部件表达按句法选择 |
 | opposite rudder | 反向方向舵 | 中；明确相对何方向 |
 | braking action | 刹车效应 | 高；用于跑道状态报告，与刹车能力、刹车力区分 |
-| slippery runway | 滑跑道 | 高；不与 `wet runway` 混同 |
-| slippery runway landing | 滑跑道着陆 | 高 |
-| wet runway | 湿跑道 | 高；不与滑跑道混同 |
+| slippery runway | 湿滑跑道 | 高；不与 `wet runway` 混同（2026-09-11 用户裁定，原“滑跑道”作废） |
+| slippery runway landing | 湿滑跑道着陆 | 高（2026-09-11 用户裁定） |
+| wet runway | 湿跑道 | 高；不与湿滑跑道（slippery runway）混同 |
 | autobrake | 自动刹车 | 高 |
 | wheel brakes | 轮刹 | 高；一般系统／动作叙述，明确指力时用“机轮刹车力” |
 | brake pedal pressure | 刹车脚蹬压力 | 高；与 `brake pedal force` 区分 |
@@ -95,7 +122,7 @@
 | tire ground friction | 轮胎—跑道摩擦力 | 高 |
 | free rolling | 自由滚动 | 高；机轮状态 |
 | locked tire / lockup | 锁死的轮胎／锁死 | 高；按名词短语或状态调整句法 |
-| skid (anti-skid context) | 滞胎 | 高；仅限防滞调压和机轮滑滞语境，不机械替换其他 `skid` |
+| skid (anti-skid context) | 打滑 | 高；仅限防滞调压和机轮滑滞语境，不机械替换其他 `skid`（2026-09-11 用户裁定，原“滞胎”作废） |
 | reported runway friction coefficient | 报告的跑道摩擦系数 | 高 |
 | equivalent runway condition | 等效跑道状况 | 中；核对采用的规章体系 |
 | displacement drag | 排移阻力 | 低/语境相关；污染跑道语境，按机理直译 |

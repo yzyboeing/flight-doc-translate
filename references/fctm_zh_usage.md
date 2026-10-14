@@ -91,7 +91,7 @@
 - `go-around / missed approach`：都可译为“复飞”，但动作与程序结构不得合并。
 - `firm touchdown / hard landing / bounced landing`：坚定接地、重着陆和跳着陆不可混同。
 - `upset recovery / stall recovery`：复杂状态改出与失速改出不可混同。
-- `slippery / wet / contaminated runway`：滑跑道、湿跑道和污染跑道不可互换。
+- `slippery / wet / contaminated runway`：湿滑跑道、湿跑道和污染跑道不可互换。
 
 ## 每次使用前核对
 

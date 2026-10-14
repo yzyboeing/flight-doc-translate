@@ -2,7 +2,7 @@
 
 ## 适用场景
 
-燃油量和供油、液压泵及压力、起落架位置和人工放轮、起飞／着陆形态及警告系统检查单。
+燃油量和供油、液压泵及压力、起落架位置和人工放轮、起飞／着陆构型及警告系统检查单。
 
 ## 高复用术语与搭配
 
@@ -24,8 +24,8 @@
 | landing gear lever will not move up after takeoff | 起飞后起落架手柄不能移到 UP 位 | 起落架手柄不能移至收上位 | 控制件状态 | QRH | 起飞／起落架 | after takeoff | 保留起飞后条件 | 已对齐 | 高 |
 | manual gear extension | 人工放起落架 | 起落架人工放出 | 非正常动作 | QRH | 起落架 | manual extension | 不等同正常放轮 | 已对齐 | 高 |
 | partial or all gear up landing | 部分或全部起落架收上着陆 | 部分／全部起落架未放下着陆 | 着陆构型 | QRH | 着陆／起落架 | landing configuration | partial 和 all 都保留 | 已对齐 | 高 |
-| landing configuration | 着陆形态 | 着陆构型 | 形态／警告标题 | QRH | 警告系统 | LANDING CONFIGURATION | 与具体形态错误事实分开 | 已对齐 | 高 |
-| takeoff configuration warning | 起飞形态警告 | 起飞构型警告 | 警告状态 | QRH | 警告系统 | TAKEOFF CONFIGURATION | 与起飞形态本身区分 | 已对齐 | 高 |
+| landing configuration | 着陆构型 | 着陆形态 | 构型／警告标题 | QRH | 警告系统 | LANDING CONFIGURATION | 与具体构型错误事实分开；统一用“构型”（2026-09-11 用户裁定，SD-5） | 已对齐 | 高 |
+| takeoff configuration warning | 起飞构型警告 | 起飞形态警告 | 警告状态 | QRH | 警告系统 | TAKEOFF CONFIGURATION | 与起飞构型本身区分；统一用“构型”（2026-09-11 用户裁定，SD-5） | 已对齐 | 高 |
 | warning horn (intermittent) | 警告喇叭（间断的） | 间歇性警告喇叭 | 音响警告 | QRH | 警告系统 | intermittent horn | 保留间断特征 | 已对齐 | 高 |
 | landing gear indicator light | 起落架指示灯 | 起落架位置指示灯 | 指示 | QRH | 起落架 | check indicator lights | 指示灯状态不等同机械位置 | 已对齐 | 高 |
 

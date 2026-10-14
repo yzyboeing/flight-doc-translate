@@ -25,7 +25,7 @@
 | touchdown point | 接地点 | 高 |
 | touchdown zone | 接地区 | 高 |
 | main landing gear | 主起落架 | 部件名称 |
-| main gear touchdown | 主轮接地 | 接地事件；强调结构时保留“主起落架” |
+| main gear touchdown | 主轮接地 | 接地事件；main gear 一律“主轮”，只有部件全称 main landing gear 用“主起落架”（2026-09-11 用户裁定，SD-5） |
 | nose landing gear | 前起落架 | 部件名称 |
 | nose wheel touchdown | 前轮接地 | 接地事件 |
 | fly the nose wheels smoothly onto the runway | 将前轮柔和飞到跑道上 | 仅在原文确有该动作时采用，不改写成压前轮 |
@@ -48,9 +48,9 @@
 | landing roll | 着陆滑跑 | 高 |
 | landing roll procedure | 着陆滑跑程序 | 不补写程序内容 |
 | directional control | 方向控制 | 高 |
-| landing distance | 着陆距离 | 与停机距离区分 |
-| stopping distance | 停机距离 | 与完整着陆距离区分 |
-| stopping capability | 停机能力 | 与刹车能力区分 |
+| landing distance | 着陆距离 | 与停止距离区分 |
+| stopping distance | 停止距离 | 与完整着陆距离区分（2026-09-11 用户裁定，SD-5） |
+| stopping capability | 停止能力 | 与刹车能力区分（2026-09-11 用户裁定，SD-5） |
 | deceleration rate | 减速率 | 高 |
 | speedbrake | 减速板 | 与 `spoiler` 区分 |
 | spoiler | 扰流板 | 部件或原文明确使用时 |
@@ -71,8 +71,8 @@
 | autobrake disarm | 自动刹车解除预位 | 不译成“自动刹车关闭” |
 | antiskid system | 防滞系统 | 高 |
 | antiskid modulation | 防滞调整／防滞调节 | 同一文件内统一；语境相关 |
-| impending skid | 即将发生的滞胎情况 | 防滞调压语境 |
-| skid cycle | 滞胎循环／多次滞胎 | 根据单复数和句法选择 |
+| impending skid | 即将发生的打滑情况 | 防滞调压语境（2026-09-11 用户裁定，SD-5） |
+| skid cycle | 打滑循环／多次打滑 | 根据单复数和句法选择（2026-09-11 用户裁定，SD-5） |
 | wheel spin-up / wheel rotation | 机轮转动 | 不机械译为“机轮起旋” |
 | differential braking | 差动刹车 | 高 |
 | brake energy | 刹车能量 | 高 |
@@ -85,13 +85,13 @@
 | reverse thrust | 反推 | 推力或操作概念 |
 | reverse thrust operation | 反推操作 | 章节或动作总称 |
 | thrust reverser | 反推装置 | 部件名称 |
-| forward thrust lever | 正推手柄 | 与反推手柄区分 |
+| forward thrust lever | 前推（推力）手柄 | 与反推手柄区分（2026-09-11 用户裁定，SD-5） |
 | reverse thrust lever | 反推手柄 | 高 |
 | reverse idle | 反推慢车 | 不倒置为“慢车反推” |
 | maximum reverse thrust | 最大反推 | 高 |
 | full reverse thrust | 全反推／最大反推 | 按原文程度和全文惯例统一；语境相关 |
 | No. 2 reverse thrust detent | 2 号反推卡位 | 737 语境；首次可保留英文标识 |
-| interlock position | 联锁位／联锁位置 | 机械位置语境 |
+| interlock position | 联锁位 | 机械位置语境；句法需要时可写“联锁位置”（2026-09-11 用户确认，SD-5） |
 | symmetrical reverse thrust | 对称反推 | 高 |
 | asymmetrical reverse thrust | 不对称反推 | 高 |
 | reverse thrust side-force component | 反推侧力分量 | 侧风着陆滑跑语境 |
@@ -133,8 +133,8 @@
 | English | 优先中文 | 使用边界 |
 |---|---|---|
 | dry runway | 干跑道 | 高 |
-| wet runway | 湿跑道 | 不与滑跑道混同 |
-| slippery runway | 滑跑道 | 不机械扩写成“湿滑跑道” |
+| wet runway | 湿跑道 | 不与湿滑跑道混同 |
+| slippery runway | 湿滑跑道 | 与 wet runway（湿跑道）区分（2026-09-11 用户裁定，SD-5） |
 | contaminated runway | 污染跑道 | 高 |
 | runway surface condition | 跑道道面状况 | 高 |
 | runway condition code (RCC) | 跑道状况代码（RCC） | 首次保留缩写 |
@@ -180,4 +180,4 @@
 - `braking action / capability / force / pedal pressure` 分别是效应、能力、力和脚蹬压力。
 - `reverse thrust / thrust reverser / reverse idle` 分别是推力、装置和位置。
 - `crab / de-crab / sideslip / cross-control` 分别是偏流、消除偏流、侧滑和交叉操纵。
-- `wet / slippery / contaminated runway` 分别是湿跑道、滑跑道和污染跑道，定义由当前来源决定。
+- `wet / slippery / contaminated runway` 分别是湿跑道、湿滑跑道和污染跑道，定义由当前来源决定。

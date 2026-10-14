@@ -53,7 +53,7 @@
 | airborne vibration monitoring system | 空中振动监控系统 | 机载振动监控系统 | 系统 | FCOM | 发动机 | Airborne Vibration Monitoring System | — | 已对齐 | 高 |
 | thrust reverser | 反推装置 | 反推 | 装置 | FCOM | 发动机 | Thrust Reverser | 中文版多数页面简称“反推”，reverse thrust 也作“反推”；需要区分装置与推力时用“反推装置／反推力” | 等义对照 | 中 |
 | reverse thrust levers | 反推手柄 | 反推力手柄 | 控制件 | FCOM | 发动机 | move the reverse thrust levers to the interlocks | 与前推力手柄成对 | 已对齐 | 高 |
-| forward thrust levers | 前推力手柄 | — | 控制件 | FCOM | 发动机 | Verify that the forward thrust levers are closed | 与反推手柄成对 | 已对齐 | 高 |
+| forward thrust levers | 前推（推力）手柄 | 前推力手柄 | 控制件 | FCOM | 发动机 | Verify that the forward thrust levers are closed | 与反推手柄成对；中文 FCOM 作“前推力手柄”，按 SD-5 统一 | 已对齐 | 高 |
 | idle operation | 慢车操作 | — | 工作状态 | FCOM | 发动机 | Idle Operation | — | 已对齐 | 高 |
 | apu shutdown | APU 关车 | — | 动作 | FCOM | APU | APU Shutdown | — | 已对齐 | 高 |
 | apu ground control panel | APU 地面控制面板 | — | 控制面板 | FCOM | APU | APU Ground Control Panel | — | 已对齐 | 高 |

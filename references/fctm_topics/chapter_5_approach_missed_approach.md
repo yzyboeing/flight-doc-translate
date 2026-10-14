@@ -17,7 +17,8 @@
 | obstruction clearance | 越障 | 也可按句法写“超障间隔”；语境相关 |
 | approach clearance | 进近许可 | 高 |
 | procedure turn | 程序转弯 | 高 |
-| stabilized approach | 稳定进近 | 不增译“理念” |
+| stabilized approach | 稳定进近 | 原文无 concept 时不加“理念” |
+| stabilized approach concept | 稳定进近理念 | concept 译“理念”（2026-09-11 用户裁定，SD-5） |
 | stabilized approach recommendation | 稳定进近推荐 | 若运营人文件使用“稳定进近要求”，需核对英文规范强度 |
 | unstable approach | 不稳定进近 | 高 |
 | missed approach consideration | 复飞注意事项 | 高 |
@@ -25,7 +26,7 @@
 | radio altimeter | 无线电高度表 | 仪表或系统 |
 | radio altitude | 无线电高度 | 测量值 |
 | thrust lever management | 推力手柄管理 | 高 |
-| approach flap configuration | 进近襟翼形态 | 高 |
+| approach flap configuration | 进近襟翼构型 | 高（2026-09-11 用户裁定，SD-5） |
 | landing flap setting | 着陆襟翼调定 | 高 |
 | flap extension | 放襟翼 | 动作语境 |
 | maneuver margin | 机动裕度 | 与最低标准、限制区分 |

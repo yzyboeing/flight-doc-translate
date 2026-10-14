@@ -27,7 +27,7 @@
 | areas of responsibility | 责任区 | 职责范围 | 机组分工 | QRH | 通用 | 各自责任区 | 与岗位名称分开 | 已对齐 | 高 |
 | inoperative item | 不工作项目 | 失效项目 | 项目状态 | QRH | 非正常 | 项目不工作 | 事件用“失效”时另行处理 | 已对齐 | 高 |
 | loss of indications | 失去指示 | 指示丧失 | 显示状态 | QRH | 非正常 | 部分或全部失去指示 | 不等同系统功能丧失 | 已对齐 | 高 |
-| configuration check | 形态检查 | 构型检查 | 检查动作 | QRH | 非正常 | 完成形态检查 | 飞行形态优先用“形态” | 已对齐 | 高 |
+| configuration check | 构型检查 | 形态检查 | 检查动作 | QRH | 非正常 | 完成构型检查 | 统一用“构型”（2026-09-11 用户裁定，SD-5） | 已对齐 | 高 |
 | captain's discretion | 机长决断 | 机长酌情决定 | 决策权限 | QRH | 非正常 | 使用机长决断 | 不译成任意处置 | 已对齐 | 高 |
 | response or action | 回答或动作 | 响应或动作 | 参考项目组成 | QRH | 非正常 | 读出回答或动作 | response 是否为口头回答需看栏目 | 等义对照 | 中 |
 | amplifying information | 扩展信息 | 补充说明 | 解释信息 | QRH | 非正常 | 读出扩展信息 | 不提升为新动作 | 已对齐 | 高 |

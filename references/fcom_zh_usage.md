@@ -23,7 +23,7 @@
 | 副翼、升降舵、方向舵、襟翼缝翼、减速板、安定面配平、马赫／速度配平、偏航阻尼器 | [飞行操纵](fcom_topics/flight_controls.md) |
 | PFD／ND 符号和故障旗、显示源与 DEU、EFIS 控制面板、备用仪表、HUD | [飞行仪表与显示](fcom_topics/flight_instruments_displays.md) |
 | FMC／CDU 术语与页面、飞行阶段、LNAV／VNAV、航路修改、RTA、偏置、IRS、GPS、数据链 | [飞行管理与导航](fcom_topics/flight_management_navigation.md) |
-| 燃油、液压、起落架、刹车和防滞、空／地系统、主警告／主警戒、形态警告、GPWS、TCAS、RAAS | [燃油、液压、起落架与警告](fcom_topics/fuel_hydraulics_gear_warnings.md) |
+| 燃油、液压、起落架、刹车和防滞、空／地系统、主警告／主警戒、构型警告、GPWS、TCAS、RAAS | [燃油、液压、起落架与警告](fcom_topics/fuel_hydraulics_gear_warnings.md) |
 | 性能签派、空中性能的表题和说明句 | [性能签派与空中性能](fcom_topics/performance_dispatch_inflight.md) |
 
 跨系统材料可以加载多个模块，但不要因孤立词命中而加载全部 FCOM 模块。
