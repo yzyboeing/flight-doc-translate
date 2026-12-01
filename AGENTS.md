@@ -12,7 +12,7 @@
 
 翻译或校订航空内容时完整读取：`references/fidelity.md`（内容最高优先级）→ `references/standing_decisions.md`（长期决策，已有结论不得重复提问）→ `references/source_authority.md`（事实来源与措辞优先级）。
 
-正式资料另读 `references/preflight_review.md`；需要生成或校订 DOCX 时再读 `references/docx_production.md`。其余按 `SKILL.md`「按任务加载参考资料」一节定向加载，**不得因孤立词命中就加载全部参考文件**。
+正式资料另读 `references/preflight_review.md`；需要生成或校订 DOCX 时再读 `references/docx_production.md` 和 `references/layout_optimization.md`（版式优化默认执行，见 SD-6）。其余按 `SKILL.md`「按任务加载参考资料」一节定向加载，**不得因孤立词命中就加载全部参考文件**。
 
 优先级：`fidelity.md` 中未被 `standing_decisions.md` 明确写明「覆盖」的条款始终是硬约束。**SD 编号只表示关联，可能是收紧也可能是澄清，不自动代表放宽。**
 

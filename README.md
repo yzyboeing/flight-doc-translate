@@ -81,7 +81,7 @@ python3 <skill-creator>/scripts/quick_validate.py .
 
 FCOM 模块决定系统名称和程序用语，不覆盖 FCTM 训练叙述，也不改变 QRH 检查单结构。条目不含程序步骤、限制值、性能数据或构型有效性。
 
-来源分层见 [来源权威与文体路由](references/source_authority.md)，双语手册维护见 [手册导入流程](references/reference_ingestion.md)，稳定分歧见 [术语冲突与决策边界](references/terminology_conflicts.md)，DOCX 生成与字体／图层检查见 [DOCX 制作与视觉 QA](references/docx_production.md)，打印重排与空白页控制见 [打印版式优化与空白页控制](references/layout_optimization.md)。
+来源分层见 [来源权威与文体路由](references/source_authority.md)，双语手册维护见 [手册导入流程](references/reference_ingestion.md)，稳定分歧见 [术语冲突与决策边界](references/terminology_conflicts.md)，DOCX 生成与字体／图层检查见 [DOCX 制作与视觉 QA](references/docx_production.md)，打印重排、源页溢出与空白页控制见 [打印版式优化与空白页控制](references/layout_optimization.md)（生成 DOCX 时默认执行）。
 
 ## 安装
 

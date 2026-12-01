@@ -34,7 +34,7 @@
 
 - 从本 skill 的 `scripts/` 直接引用样式模块，避免复制后漂移：黑白稿用 `style_mono.js`；彩色稿用经过原文采色配置的 `style_boeing.js`。
 - `page_setup.js` 提供 A4、装订边和目录组件。页眉页脚按原文还原（SD-2）；`buildFooter()`、复核状态横幅与版本块保留但默认不调用（SD-2、SD-4）。
-- 正文西文 Times New Roman、中文 STSong、10.5 pt；彩色刊物西文 Arial、中文 Microsoft YaHei。不用 Segoe UI（LibreOffice 渲染链中不可用）。表格线 0.5 pt，黑白稿表头不新增底纹。
+- 正文西文 Times New Roman、中文 STSong、10.5 pt；彩色刊物西文 Arial、中文 Microsoft YaHei。不默认使用 Segoe UI（维护时在 macOS 的 LibreOffice 渲染链中实测不可用，会回退成其他字体）。表格线 0.5 pt，黑白稿表头不新增底纹。
 - 正文字号、图幅和页边距不为保持源页一一对应而压缩；源页溢出、续页和图组按 `layout_optimization.md`「源页溢出与续页」处理。
 - 中文使用全角斜杠“／”和破折号“——”；图表编号写作“图 1”“表 1”。字符样式转换不得改变引文内容、英文标签或链接范围。
 - 文件名使用英文或拼音。
