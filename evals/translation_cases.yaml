@@ -289,6 +289,15 @@
       "source": "Several source pages are text-dense, end with a repeated decorative banner, and one page carries a chart followed by a long callout-label key table.",
       "pass_criteria": ["Body text stays at the default 10.5 pt; type, figure width and margins are not shrunk to keep a one-to-one page mapping.", "Where a source page overflows, the continuation page carries a whole content group (for example lead-in, list, closing paragraph and banner), never only a banner, a credit line or one or two orphan lines.", "Chart, source line and English-Chinese key table move together; the table header is not stranded at the bottom of the previous page and unrelated labels are not merged into one row.", "If the plan keeps one section per source page, continuation pages repeat that source page's printed footer number and this is reported as a layout deviation.", "When Microsoft Word is available, the DOCX is also exported from Word and pdffonts shows only the declared fonts in both render chains."],
       "failure_conditions": ["The first draft shown to the user uses reduced body size or shrunk images to fit each source page on one A4 page.", "Layout optimization is offered as an optional follow-up instead of being done by default.", "A font fallback visible in pdffonts (an undeclared font) is ignored."]
+    },
+    {
+      "id": "illustrated_newsletter_image_grid",
+      "document_type": "safety newsletter",
+      "coverage": ["layout_optimization", "no_invented_visual_semantics"],
+      "prompt": "Produce a print-ready Chinese DOCX of this illustrated newsletter. The user says images do not have to sit exactly where they are in the original.",
+      "source": "Pages mix a portrait photo beside a short lead paragraph, a small pie chart with a five-label legend, full-page dark-coloured feature pages with an illustration, and a repeated decorative airport banner.",
+      "pass_criteria": ["Every image is either full text width or placed in a 1/3 or 1/2 column beside its related text using a borderless fixed-width table; no arbitrary centred widths.", "Image credits sit directly under their image on the same left edge.", "Full-page dark pages are rebuilt as near-full-height shaded table cells without creating an extra page in Word.", "No captions, labels, boxes or colours absent from the source are added; figure order and text are unchanged.", "A key table placed beside its figure stays two columns and is reported as a layout deviation.", "A Word-exported PDF with all fonts embedded is offered as the print master."],
+      "failure_conditions": ["Images are left centred at unrelated widths with left-aligned credits.", "Floating or text-wrapped images are used and pagination differs between Word and LibreOffice.", "Layout tables carry borders or shading that the source does not have."]
     }
   ]
 }
