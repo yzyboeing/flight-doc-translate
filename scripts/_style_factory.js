@@ -18,9 +18,13 @@ const fontMap = (latin, cjk) => ({
   latin: { ascii: latin, hAnsi: latin, eastAsia: latin },
   cjk: { ascii: cjk, hAnsi: cjk, eastAsia: cjk },
 });
-const BODY_FONTS = fontMap('Times New Roman', process.env.FLIGHT_DOC_SERIF_CJK || 'Songti SC');
-const COLOR_FONTS = fontMap('Segoe UI', process.env.FLIGHT_DOC_SANS_CJK || 'Hiragino Sans GB');
-const CJK_CHAR = /[\u3000-\u303F\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF]/;
+// 默认字体须同时通过 Word 导出 PDF 与 LibreOffice 两条渲染链（pdffonts 只出现声明的字体）。
+// Songti SC、Hiragino Sans GB 等 macOS 系统字体在 Word 导出时会被替换成其他字体或混排字形；
+// Segoe UI 在 LibreOffice 中不可用。STSong、Microsoft YaHei 随 Office 提供，两条链均实测通过。
+const BODY_FONTS = fontMap('Times New Roman', process.env.FLIGHT_DOC_SERIF_CJK || 'STSong');
+const COLOR_FONTS = fontMap('Arial', process.env.FLIGHT_DOC_SANS_CJK || 'Microsoft YaHei');
+// 箭头交给中文字体，避免西文字体缺字形时回退成方框或数学字体
+const CJK_CHAR = /[\u2190-\u21FF\u3000-\u303F\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF]/;
 
 function cleanHex(value, label) {
   const normalized = String(value || '').replace(/^#/, '').toUpperCase();

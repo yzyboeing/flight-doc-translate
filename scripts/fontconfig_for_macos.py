@@ -22,6 +22,9 @@ def main() -> int:
         Path("/System/Library/Fonts/Supplemental"),
         Path("/Library/Fonts"),
         Path.home() / "Library/Fonts",
+        # Microsoft Office 自带字体（STSong、Microsoft YaHei 等）；
+        # 加入后 LibreOffice 与 Word 使用同一套中文字体，两条渲染链可比对。
+        *[Path(f"/Applications/Microsoft {app}.app/Contents/Resources/DFonts") for app in ("Word", "Excel", "PowerPoint")],
     ]
     directories = [path.resolve() for path in candidates if path.is_dir()]
 

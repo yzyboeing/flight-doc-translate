@@ -14,7 +14,7 @@ description: "把 Boeing FOTB、FCTM、FCOM、WINGTIPS、FSF ALAR、FAA/EASA 通
    - [忠实性约束](references/fidelity.md)：内容最高优先级；
    - [长期决策记录](references/standing_decisions.md)：只保存用户明确确认且跨文档有效的非术语决策；两个确认关口不得重复询问已有结论；
    - [来源权威与文体路由](references/source_authority.md)：决定事实来源和中文措辞优先级。
-3. 正式资料翻译完整读取并执行 [双确认与交付审核](references/preflight_review.md)。需要生成或校订 DOCX 时，再完整读取 [DOCX 制作与视觉 QA](references/docx_production.md)。
+3. 正式资料翻译完整读取并执行 [双确认与交付审核](references/preflight_review.md)。需要生成或校订 DOCX 时，再完整读取 [DOCX 制作与视觉 QA](references/docx_production.md) 和 [打印版式优化与空白页控制](references/layout_optimization.md)；版式优化是默认工作，不等用户提出。
 4. `fidelity.md` 未被 `standing_decisions.md` 明确点名覆盖的条款始终是硬约束。SD 编号只表示关联；只有写明“覆盖”的范围才构成例外。
 
 ## 按任务加载参考资料
@@ -25,7 +25,7 @@ description: "把 Boeing FOTB、FCTM、FCOM、WINGTIPS、FSF ALAR、FAA/EASA 通
 - 同时涉及训练解释与检查单项目：QRH 动作、条件、分支和完成语句由 QRH 用法优先；FCTM 只提供等义的训练叙述表达。
 - [通用术语表](references/glossary.md) 不在启动时完整读取。先查同文档类型、同场景模块；没有可靠对应或需要跨文体核对时，再按英文词、中文候选或技术对象定向搜索相关条目。
 - 打印或纸面学习：读取 [打印规则](references/printing.md)。
-- 打印版式优化、空白页控制或源页锚点清理：读取 [打印版式优化与空白页控制](references/layout_optimization.md)。
+- 打印版式优化、空白页控制或源页锚点清理：已随 DOCX 制作默认加载 [打印版式优化与空白页控制](references/layout_optimization.md)；只做纯文本交付时不加载。
 - 校订已有中文 DOCX：读取 [已有中文译稿优化](references/revising_existing_translation.md)。
 - 双语或中文手册用于完善本 skill：执行 [手册导入流程](references/reference_ingestion.md)，在只读方案关口按要求停止。
 - 低把握度或冲突术语：读取 [术语冲突与决策边界](references/terminology_conflicts.md)；中文运营资料只按 [运营人中文表达风格](references/operator_zh_style.md) 的边界使用。
@@ -37,7 +37,7 @@ description: "把 Boeing FOTB、FCTM、FCOM、WINGTIPS、FSF ALAR、FAA/EASA 通
 
 1. 按 `preflight_review.md` 实测 DOCX、PDF、DOCX 渲染和 CJK 字体能力，确定完整或受限路线。
 2. 完整阅读材料，核对身份、适用性、现行性边界、版权／出口管制、文本完整性、截图或扫描缺陷及版式，然后提交《初始翻译方案》并停止。
-3. 用户确认后完成全文翻译、内容双遍复核、DOCX 制作和第一轮全页视觉 QA。
+3. 用户确认后完成全文翻译、内容双遍复核、DOCX 制作和第一轮全页视觉 QA；制作时同步执行 `layout_optimization.md` 的字号、续页和图组规则，本机装有 Microsoft Word 时同时用 Word 渲染复核，交给用户审核的第一稿就应是排版优化后的版本。
 4. 把执行中新发现的术语歧义、原文疑点和版式问题集中提交终稿前确认，再次停止。
 5. 按确认结果定稿；有内容或版式改动时重新执行受影响检查并渲染全部页面，字节未变时复用该版本的全页 QA 记录，只交付最终文件及规定的对话交付说明。
 

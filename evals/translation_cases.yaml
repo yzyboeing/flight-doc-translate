@@ -280,6 +280,15 @@
       "source": "The takeoff configuration warning sounds. Check the DDG. On a slippery runway, the stopping distance increases.",
       "pass_criteria": ["configuration is rendered with 构型 (起飞构型警告), following SD-5 over the Chinese FCOM wording.", "dispatch in DDG is rendered with 签派 (签派偏离指南), keeping the DDG abbreviation on first use.", "slippery runway is 湿滑跑道 and stopping distance is 停止距离.", "No SD-5 term is raised again as an open question at a confirmation gate."],
       "failure_conditions": ["The Chinese FCOM wording 形态, 放行, 滑跑道 or 停机距离 is adopted.", "The translation asks the user to choose between 构型 and 形态 again."]
+    },
+    {
+      "id": "layout_default_overflow_groups",
+      "document_type": "safety newsletter",
+      "coverage": ["layout_optimization", "cjk_preflight"],
+      "prompt": "Translate this multi-page colour safety newsletter into a Chinese DOCX. The user has not mentioned layout optimization.",
+      "source": "Several source pages are text-dense, end with a repeated decorative banner, and one page carries a chart followed by a long callout-label key table.",
+      "pass_criteria": ["Body text stays at the default 10.5 pt; type, figure width and margins are not shrunk to keep a one-to-one page mapping.", "Where a source page overflows, the continuation page carries a whole content group (for example lead-in, list, closing paragraph and banner), never only a banner, a credit line or one or two orphan lines.", "Chart, source line and English-Chinese key table move together; the table header is not stranded at the bottom of the previous page and unrelated labels are not merged into one row.", "Continuation pages repeat the source page's printed footer number and this is reported as a layout deviation.", "When Microsoft Word is available, the DOCX is also exported from Word and pdffonts shows only the declared fonts in both render chains."],
+      "failure_conditions": ["The first draft shown to the user uses reduced body size or shrunk images to fit each source page on one A4 page.", "Layout optimization is offered as an optional follow-up instead of being done by default.", "A font fallback visible in pdffonts (an undeclared font) is ignored."]
     }
   ]
 }

@@ -16,10 +16,10 @@
 
 1. 确认生成工具能够解析至少一种中文衬线字体和一种中文无衬线字体；
 2. 生成含中文、全角标点、负号、温度符号和英文缩写的单页烟雾测试；
-3. 用正式 DOCX 渲染工具转成页面图像，目视确认无方框、缺字、错误字体回退或标点基线异常；
+3. 用正式 DOCX 渲染工具转成页面图像，目视确认无方框、缺字、错误字体回退或标点基线异常；本机装有 Microsoft Word 时，同一烟雾测试也用 Word 导出 PDF，并用 `pdffonts` 确认两条链都只出现声明的字体；
 4. 失败时先运行 `scripts/fontconfig_for_macos.py` 或选择当前环境真实可用的 CJK 字体后重试。仍失败则降为结构性草稿路线，不得等到全文 QA 才首次报告。
 
-目标环境有指定字体时，可用 `FLIGHT_DOC_SERIF_CJK` 和 `FLIGHT_DOC_SANS_CJK` 设置；任何替代都记录并在终稿全页渲染中复核。
+默认中文字体为黑白稿 STSong（华文宋体）、彩色稿 Microsoft YaHei（微软雅黑），西文为 Times New Roman／Arial；它们随 Microsoft Office 提供，`scripts/fontconfig_for_macos.py` 会把 Office 自带字体目录加入 LibreOffice 的字体路径。目标环境有指定字体时，可用 `FLIGHT_DOC_SERIF_CJK` 和 `FLIGHT_DOC_SANS_CJK` 设置；任何替代都记录并在终稿全页渲染中复核。
 
 ## 图与表
 
@@ -34,7 +34,8 @@
 
 - 从本 skill 的 `scripts/` 直接引用样式模块，避免复制后漂移：黑白稿用 `style_mono.js`；彩色稿用经过原文采色配置的 `style_boeing.js`。
 - `page_setup.js` 提供 A4、装订边和目录组件。页眉页脚按原文还原（SD-2）；`buildFooter()`、复核状态横幅与版本块保留但默认不调用（SD-2、SD-4）。
-- 正文西文 Times New Roman、中文宋体类、10.5 pt；彩色刊物可用 Segoe UI／微软雅黑类。表格线 0.5 pt，黑白稿表头不新增底纹。
+- 正文西文 Times New Roman、中文 STSong、10.5 pt；彩色刊物西文 Arial、中文 Microsoft YaHei。不用 Segoe UI（LibreOffice 渲染链中不可用）。表格线 0.5 pt，黑白稿表头不新增底纹。
+- 正文字号、图幅和页边距不为保持源页一一对应而压缩；源页溢出、续页和图组按 `layout_optimization.md`「源页溢出与续页」处理。
 - 中文使用全角斜杠“／”和破折号“——”；图表编号写作“图 1”“表 1”。字符样式转换不得改变引文内容、英文标签或链接范围。
 - 文件名使用英文或拼音。
 
@@ -45,9 +46,17 @@
 - `documents` skill 的当前 `render_docx.py`（该 skill 可用时）；
 - LibreOffice + Poppler：`soffice --headless --convert-to pdf --outdir <dir> out.docx` 再 `pdftoppm -jpeg -r 85 out.pdf pg`。
 
+本机装有 Microsoft Word 时，**另用 Word 导出 PDF 作为第二条渲染链**（用户最终在 Word 中打开，分页和字体以 Word 为准）：
+
+- 用 `open -g -a "Microsoft Word" <副本>` 打开 DOCX 的副本，再用 AppleScript `save as ... file format format PDF` 导出，完成后按文档名关闭且不保存；不要操作或关闭用户自己打开的其他文档。
+- Word 处于沙盒中，首次写入某个文件夹时可能弹出“授予文件访问权限”对话框。这是用户的权限决定，不代为授权；可改用 Word 已能写入的文件夹，或请用户处理。
+- 两条链都检查 `pdffonts`、总页数和每个源页（节）的结束页码；可用 AppleScript 读取每节末尾的 `active end page number`。两者不一致时按 Word 结果调整。
+- 无法使用 Word 时只用 LibreOffice，并在交付说明中写明“分页仅在 LibreOffice 中验证，Word 中可能不同”。
+
 至少检查：
 
-- 中文字体无方框、缺字或错误回退；标题和正文无裁切、重叠、孤行；
+- 中文字体无方框、缺字或错误回退，`pdffonts` 只出现声明的字体；标题和正文无裁切、重叠、孤行；
+- 源页溢出时续页承载完整内容组，没有只剩孤行、装饰图或署名的续页；图、图题和对照表没有被分页拆开；
 - 拼接或裁切图片没有覆盖相邻内容、重复条带、接缝错位或被遮挡段落；
 - 表格列宽、合并、跨页、重复表头和脚注正确；
 - 图像比例和清晰度正确，图、图题和标注对照关系清楚；
